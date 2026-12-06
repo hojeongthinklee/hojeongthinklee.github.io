@@ -36,7 +36,7 @@ I am a Ph.D. student in the Department of Computer Sciences at the University of
 
 <br>
 
-**I am looking for internship opportunities for Summer 2027** in on-device AI and mobile systems. Please reach out!
+**I am looking for internship opportunities for Summer 2027**. Please reach out!
 
 
 
