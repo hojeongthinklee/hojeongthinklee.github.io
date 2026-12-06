@@ -4,6 +4,12 @@
 
 // Typography
 
+// Most sizes below are in rem, so this scales the whole site's text down
+// from the browser default of 16px.
+html {
+  font-size: 14.5px;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   // MDB's Roboto stack relies on weights 300 and 500, which Arial does not
@@ -199,7 +205,7 @@ blockquote {
 
 @media (min-width: 576px) {
   .profile {
-    width: 26%;
+    width: 22%;
 
     .address {
       p {

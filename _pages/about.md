@@ -34,6 +34,10 @@ I am a Ph.D. student in the Department of Computer Sciences at the University of
 - **On-device AI & Mobile Systems**: Efficient AI inference on mobile devices
 - **Networked Multimedia Systems**: Real-time streaming systems for media applications
 
+<br>
+
+**I am looking for internship opportunities for Summer 2027** in on-device AI and mobile systems. Please reach out!
+
 
 
 <!-- Changed? Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
