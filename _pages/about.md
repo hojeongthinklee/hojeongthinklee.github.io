@@ -27,7 +27,7 @@ I am a Ph.D. student in the Department of Computer Sciences at the University of
 
 - **Korea University**: M.S. and B.E. in Computer Science and Engineering, advised by [Prof. Hyogon Kim](http://widen.korea.ac.kr)
 - **Internet Systems Lab, University of Colorado Boulder**: Visiting scholar, collaborated with [Prof. Sangtae Ha](https://netstech.org/sangtaeha/) and [Prof. Seyeon Kim](https://seralab.korea.ac.kr/people/)
-- **Carnegie Mellon University**: Visiting student in an AI-focused intensive program
+- **Carnegie Mellon University**: Visiting scholar in an AI intensive program
 
 ##### Research Interests
 
